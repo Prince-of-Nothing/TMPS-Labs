@@ -1,7 +1,9 @@
 # Lab 2 Report — Structural Design Patterns
-
-**Course:** TMPS · **Author:** Pleșu Dinu (FAF241) · **Technology:** C# / .NET 10, MAUI Android client
-**Repository:** `Lab2/Core` (shared library), `Lab2/App` (Android client), `Tests/Watchlist.Tests` (unit tests)
+**Course:** Tehnici și Mecanisme de Proiectare Software (TMPS)  
+**Author:** Dinu Pleșu, FAF241  
+**Technology:** C# / .NET 10 MAUI (Android)  
+**Year:** 2026  
+**Instructor:** Istrati Daniel
 
 ## Objectives
 
