@@ -1,8 +1,9 @@
 # Lab 3 Report — Behavioral Design Patterns
-
-**Course:** TMPS · **Author:** Pleșu Dinu (FAF241) · **Technology:** C# / .NET 10, MAUI Android client
-**Package:** `net.plesu.dinu.shameless.watchlist`
-**Repository:** `Lab3/Behavioral` (pattern library), `Lab3/App` (Android client), `Lab2/Core` (shared from Lab 2), `Tests/Watchlist.Tests`
+**Course:** Tehnici și Mecanisme de Proiectare Software (TMPS)  
+**Author:** Dinu Pleșu, FAF241  
+**Technology:** C# / .NET 10 MAUI (Android)  
+**Year:** 2026  
+**Instructor:** Istrati Daniel
 
 ## Objectives
 
